@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Corrida Urbana",
+    "category": "Corrida",
+    "price": "29,90",
+    "description": "Dispute corridas em uma cidade aberta.",
+    "cover": ""
+  },
+  {
+    "id": 2,
+    "title": "Aventura Selvagem",
+    "category": "Aventura",
+    "price": "39,90",
+    "description": "Explore cenários e complete desafios.",
+    "cover": ""
+  },
+  {
+    "id": 3,
+    "title": "Batalha de Arena",
+    "category": "Ação",
+    "price": "19,90",
+    "description": "Entre na arena e enfrente seus rivais.",
+    "cover": ""
+  },
+  {
+    "id": 4,
+    "title": "Mistério da Cidade",
+    "category": "Estratégia",
+    "price": "24,90",
+    "description": "Resolva enigmas e descubra segredos.",
+    "cover": ""
+  },
+  {
+    "id": 1797902277161,
+    "title": "Corrida Urbana",
+    "category": "Corrida",
+    "price": "29,90",
+    "description": "Corridas em uma cidade aberta",
+    "cover": ""
+  }
+]
